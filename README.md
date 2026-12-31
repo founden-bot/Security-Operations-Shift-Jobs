@@ -2,7 +2,7 @@
 
 Live tracker of primary security operations, SOC analyst, incident response, and detection engineering openings grouped by **employer-stated working hours**, updated twice daily, last on **December 31, 2026**. A role that closes leaves the list automatically.
 
-Out of **1,395** open primary security operations roles today, **342** explicitly state working hours or on-call expectations across **257** employers, while **996** omit working hours (kept separate instead of guessed as 9 to 5).
+Out of **1,391** open primary security operations roles today, **345** explicitly state working hours or on-call expectations across **259** employers, while **990** omit working hours (kept separate instead of guessed as 9 to 5).
 
 Filter live by shift, country, remote eligibility, clearance, and employer on [CyberJobs.cc Security Operations Shift Finder](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts).
 
@@ -10,13 +10,13 @@ Filter live by shift, country, remote eligibility, clearance, and employer on [C
 
 | Shift schedule | Open roles (US/CA/UK/EU) | Live page | Subscribe by RSS |
 | --- | ---: | --- | --- |
-| [Weekday / day shift (no on-call stated)](weekday-day-shift.md) | 49 | [Browse](https://cyberjobs.cc/security-operations-jobs/weekday-no-oncall?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekday-no-oncall) |
-| [Weekday / day shift + on-call](weekday-day-shift.md#weekday--day-shift-with-on-call-rotation) | 21 | [Browse](https://cyberjobs.cc/security-operations-jobs/weekday-day?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=fixed-shifts) |
+| [Weekday / day shift (no on-call stated)](weekday-day-shift.md) | 48 | [Browse](https://cyberjobs.cc/security-operations-jobs/weekday-no-oncall?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekday-no-oncall) |
+| [Weekday / day shift + on-call](weekday-day-shift.md#weekday--day-shift-with-on-call-rotation) | 20 | [Browse](https://cyberjobs.cc/security-operations-jobs/weekday-day?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=fixed-shifts) |
 | [Evening / 2nd shift](evening-and-night-shifts.md#evening--2nd-shift) | 6 | [Browse](https://cyberjobs.cc/security-operations-jobs/evening-shift?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=evening-shift) |
 | [Night / 3rd shift](evening-and-night-shifts.md#night--3rd-shift) | 10 | [Browse](https://cyberjobs.cc/security-operations-jobs/night-shift?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=night-shift) |
-| [Weekend shift](weekend-and-rotating-shifts.md#weekend-shift) | 25 | [Browse](https://cyberjobs.cc/security-operations-jobs/weekend-shift?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekend-shift) |
+| [Weekend shift](weekend-and-rotating-shifts.md#weekend-shift) | 26 | [Browse](https://cyberjobs.cc/security-operations-jobs/weekend-shift?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekend-shift) |
 | [Rotating / 24x7 shifts](weekend-and-rotating-shifts.md#rotating--247-shifts) | 29 | [Browse](https://cyberjobs.cc/security-operations-jobs/rotating-shifts?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=rotating-shifts) |
-| [Employers hiring by shift (full matrix)](employers-by-shift.md) | 257 employers | [Matrix](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts#employers-by-shift) | [All shifts OPML](https://cyberjobs.cc/feeds/opml.xml?source=github-secops-shifts) |
+| [Employers hiring by shift (full matrix)](employers-by-shift.md) | 259 employers | [Matrix](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts#employers-by-shift) | [All shifts OPML](https://cyberjobs.cc/feeds/opml.xml?source=github-secops-shifts) |
 
 ## Top employers stating shifts right now
 
@@ -26,7 +26,7 @@ Filter live by shift, country, remote eligibility, clearance, and employer on [C
 | [Nightwing](https://cyberjobs.cc/platforms/hackajob?src=github-secops-shifts) | 2 | - | 2 | 2 | 4 | 2 | - |
 | [SpaceX](https://cyberjobs.cc/platforms/spacex?src=github-secops-shifts) | - | - | - | - | - | - | 9 |
 | [Dragos](https://cyberjobs.cc/platforms/dragos?src=github-secops-shifts) | - | - | - | - | 4 | 1 | 3 |
-| [Leidos](https://cyberjobs.cc/cybersecurity-jobs/at/leidos?src=github-secops-shifts) | 2 | - | - | 1 | 1 | 2 | 1 |
+| [Leidos](https://cyberjobs.cc/cybersecurity-jobs/at/leidos?src=github-secops-shifts) | 2 | - | - | 1 | 1 | 1 | 1 |
 | [Truist](https://cyberjobs.cc/cybersecurity-jobs/at/truist?src=github-secops-shifts) | 2 | 2 | - | - | 1 | 1 | - |
 | [Arctic Wolf](https://cyberjobs.cc/platforms/arctic-wolf?src=github-secops-shifts) | 4 | - | - | - | - | - | 1 |
 | [Aspenview Technology Partners](https://cyberjobs.cc/cybersecurity-jobs/at/aspenview-technology-partners?src=github-secops-shifts) | - | - | - | 1 | - | 1 | 3 |
@@ -40,17 +40,18 @@ Filter live by shift, country, remote eligibility, clearance, and employer on [C
 | [CACI](https://cyberjobs.cc/cybersecurity-jobs/at/caci?src=github-secops-shifts) | - | - | - | - | - | - | 3 |
 | [Colt Technology Services](https://cyberjobs.cc/platforms/hackajob?src=github-secops-shifts) | - | - | - | - | - | - | - |
 | [CyberOne](https://cyberjobs.cc/platforms/cyberone?src=github-secops-shifts) | - | - | - | - | - | 2 | - |
+| [Flatiron Health](https://cyberjobs.cc/cybersecurity-jobs/at/flatiron-health?src=github-secops-shifts) | - | - | - | - | - | - | 3 |
 | [Gruve](https://cyberjobs.cc/platforms/gruve?src=github-secops-shifts) | - | - | - | - | - | 2 | 1 |
-| [GuidePoint Security](https://cyberjobs.cc/platforms/guidepoint-security?src=github-secops-shifts) | - | - | - | - | - | - | 3 |
 
-See all 257 employers in [employers-by-shift.md](employers-by-shift.md).
+See all 259 employers in [employers-by-shift.md](employers-by-shift.md).
 
 ## Newest fixed-shift primary openings
 
-### United States (98)
+### United States (97)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [SOC Analyst (Nights)](https://cyberjobs.cc/jobs/soc-analyst-nights-79be9d962287?src=github-secops-shifts) | Concentric | Seattle, Washington | $35/hr | Fixed weekend shift - "\*This is a full-time position, working the night shift Wednesday through Saturday from 0800 - 06… | No visa sponsorship | Dec 30 |
 | [Cyber Security Analyst II](https://cyberjobs.cc/jobs/cyber-security-analyst-ii-fc15717d0b67?src=github-secops-shifts) | Amentum | MacDill AFB, FL, US | $77,000–$83,000/yr | Weekday / day shift - "Attendance: Normal hours are Monday – Friday between 6:00am to 4:00pm." | TS/SCI, held already | Dec 29 |
 | [Lead Systems Security Analyst](https://cyberjobs.cc/jobs/lead-systems-security-analyst-858cc5fde518?src=github-secops-shifts) | Brown University Health | Remote, United States |  | Weekday / day shift + on-call - "M-F 8:00am-4:30pm" |  | Dec 29 |
 | [Information Security Launch Intern (Summer 2027)](https://cyberjobs.cc/jobs/information-security-launch-intern-summer-2027-0322c10278b0?src=github-secops-shifts) | CrowdStrike | USA - Sunnyvale, CA | $28–$35/hr | Weekday / day shift - "Time Commitment: Interns are expected to work 40 hours per week, Monday through Friday, during s… |  | Dec 29 |
@@ -85,7 +86,6 @@ See all 257 employers in [employers-by-shift.md](employers-by-shift.md).
 | [Senior Info Security Analyst Attack Surface Lead](https://cyberjobs.cc/jobs/senior-info-security-analyst-attack-surface-lead-1b76db740d33?src=github-secops-shifts) | Mass General Brigham | Somerville-MA, United States | $93,953.60–$136,739.20/yr | Weekday / day shift - "Monday–Friday, Eastern business hours." |  | Dec 15 |
 | [Lead Security Engineer- CIRC](https://cyberjobs.cc/jobs/lead-security-engineer-circ-ef708b64f51e?src=github-secops-shifts) | Truist | Atlanta, GA |  | Weekday / day shift - "1st shift (United States of America)" |  | Dec 15 |
 | [Security Engineer - CIRC](https://cyberjobs.cc/jobs/security-engineer-circ-bfc641bafbe7?src=github-secops-shifts) | Truist | Atlanta, GA |  | Weekday / day shift + on-call - "1st shift (United States of America)" |  | Dec 15 |
-| [Senior Security Engineer- CIRC](https://cyberjobs.cc/jobs/senior-security-engineer-circ-f84e950551ab?src=github-secops-shifts) | Truist | Atlanta, GA |  | Weekday / day shift + on-call - "1st shift (United States of America)" |  | Dec 15 |
 
 The newest 35 are shown. [Filter all of them on CyberJobs.cc](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts).
 

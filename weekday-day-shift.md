@@ -4,7 +4,7 @@ Primary security operations roles whose postings explicitly state Monday to Frid
 
 ## Weekday / day shift (no on-call stated)
 
-### United States (40)
+### United States (39)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -46,7 +46,6 @@ Primary security operations roles whose postings explicitly state Monday to Frid
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-b6d9b1175f6b?src=github-secops-shifts) | Hillpointe | Winter Park, FL |  | Weekday / day shift - "The role is 100% onsite and requires regular attendance at the designated corporate office durin… |  | Oct 9 |
 | [Summer 2027 Intern - Cybersecurity](https://cyberjobs.cc/jobs/summer-2027-intern-cybersecurity-bfd9401ffa16?src=github-secops-shifts) | Manitowoc | Shady Grove, PA, United States |  | Weekday / day shift - "Availability to work 40 hours per week, Monday through Friday, from 8:00 a.m. to 5:00 p.m., duri… |  | Oct 6 |
 | [Cyber Defense Threat Hunting Analyst](https://cyberjobs.cc/jobs/cyber-defense-threat-hunting-analyst-a79a95bfb713?src=github-secops-shifts) | Resource Management Concepts | Quantico, Virginia, United States | $125,000–$145,000/yr | Weekday / day shift - "We offer Monday to Friday full-time day shift work, and can assist in paid relocation." | TS/SCI, held already | Sep 30 |
-| [Summer Associate Internship (Information Security Analyst)](https://cyberjobs.cc/jobs/summer-associate-internship-information-security-analyst-8a71fb81b4b5?src=github-secops-shifts) | Navy Federal Credit Union | Vienna, VA, United States | $26.44–$46.88/hr | Weekday / day shift - "Monday – Friday, 8:00 AM – 4:30 PM" |  | Sep 9 |
 | [Defensive Security Analyst-Washington, DC](https://cyberjobs.cc/jobs/defensive-security-analyst-washington-dc-f4fd10ec7243?src=github-secops-shifts) | SpecterOps | Hybrid, Washington DC | $110,000–$160,000/yr | Weekday / day shift - "Have the following operating hours: Monday through Friday, 9AM - 6PM US Eastern Time on site at… | TS/SCI | Jan 23 |
 
 ### Canada (6)
@@ -82,7 +81,7 @@ Primary security operations roles whose postings explicitly state Monday to Frid
 
 ## Weekday / day shift with on-call rotation
 
-### United States (18)
+### United States (17)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -96,7 +95,6 @@ Primary security operations roles whose postings explicitly state Monday to Frid
 | [Information Security Consultant - Incident Response](https://cyberjobs.cc/jobs/information-security-consultant-incident-response-c7f7df7c00a3?src=github-secops-shifts) | MassMutual | Springfield, MA, United States |  | Weekday / day shift + on-call - "Availability to work Monday through Friday, 8:00 a.m. to 5:00 p.m." |  | Dec 9 |
 | [Systems & Security Administrator, Full Time](https://cyberjobs.cc/jobs/systems-security-administrator-full-time-a2868f38aaea?src=github-secops-shifts) | Cabinet Peaks Medical Center | Libby, Montana | $30.87–$43.22 | Weekday / day shift + on-call - "Full-time days, typically Monday–Friday, 8:00 a.m.–4:30 p.m.; participation in rotatin… |  | Dec 3 |
 | [Senior Security Engineer, Insider Threat Detection & Response](https://cyberjobs.cc/jobs/senior-security-engineer-insider-threat-detection-response-8bb6989e691f?src=github-secops-shifts) | Maleda Tech | Remote (United States) | $115–$137/hr | Weekday / day shift + on-call - "Work Schedule: Full-time, 40 hours per week (Monday-Friday), plus participation in an… | No visa sponsorship | Dec 3 |
-| [Incident Response and Forensic Analyst](https://cyberjobs.cc/jobs/incident-response-and-forensic-analyst-231fd39f87ea?src=github-secops-shifts) | The Aerospace Corporation | Colorado Springs, CO | $143,300–$214,900/yr | Weekday / day shift + on-call - "Schedule flexibility may be available depending on the role and manager approval, incl… | Secret, held already | Dec 1 |
 | [Security Operations Center Analyst](https://cyberjobs.cc/jobs/security-operations-center-analyst-b72535b6214c?src=github-secops-shifts) | Esri | Vienna, Virginia, United States | $70,304–$114,400/yr | Weekday / day shift + on-call - "Primary schedule is business hours, Monday through Friday." | Clearance, eligible to obtain | Nov 19 |
 | [Information Security Analyst Tier 1](https://cyberjobs.cc/jobs/information-security-analyst-tier-1-e055f4982f74?src=github-secops-shifts) | Kraft & Kennedy | Remote (United States) | $65,000–$70,000/yr | Weekday / day shift + on-call - "Additional responsibilities would include reviewing client security needs and recommen… |  | Nov 19 |
 | [Sr. Incident Responder](https://cyberjobs.cc/jobs/sr-incident-responder-2eee3c39ecbe?src=github-secops-shifts) | Fiserv | Alpharetta, Georgia; Columbus +2 more | $109,000–$182,400/yr | Weekday / day shift + on-call - "Schedule: Regular Monday–Friday, 9:00 a.m.–5:00 p.m., with an on-call rotation approxi… | No visa sponsorship | Nov 13 |

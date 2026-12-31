@@ -1,6 +1,6 @@
 # Employers Hiring Security Operations Staff by Shift
 
-All **257** employers with open primary security operations roles stating explicit working hours or on-call expectations. Updated December 31, 2026. [Back to README](README.md) · [Interactive shift finder on CyberJobs.cc](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts).
+All **259** employers with open primary security operations roles stating explicit working hours or on-call expectations. Updated December 31, 2026. [Back to README](README.md) · [Interactive shift finder on CyberJobs.cc](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts).
 
 | Employer | Day (no on-call) | Day + on-call | 2nd / Evening | 3rd / Night | Weekend | 24/7 Rotating | On-call |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -8,7 +8,7 @@ All **257** employers with open primary security operations roles stating explic
 | [Nightwing](https://cyberjobs.cc/platforms/hackajob?src=github-secops-shifts) | 2 | - | 2 | 2 | 4 | 2 | - |
 | [SpaceX](https://cyberjobs.cc/platforms/spacex?src=github-secops-shifts) | - | - | - | - | - | - | 9 |
 | [Dragos](https://cyberjobs.cc/platforms/dragos?src=github-secops-shifts) | - | - | - | - | 4 | 1 | 3 |
-| [Leidos](https://cyberjobs.cc/cybersecurity-jobs/at/leidos?src=github-secops-shifts) | 2 | - | - | 1 | 1 | 2 | 1 |
+| [Leidos](https://cyberjobs.cc/cybersecurity-jobs/at/leidos?src=github-secops-shifts) | 2 | - | - | 1 | 1 | 1 | 1 |
 | [Truist](https://cyberjobs.cc/cybersecurity-jobs/at/truist?src=github-secops-shifts) | 2 | 2 | - | - | 1 | 1 | - |
 | [Arctic Wolf](https://cyberjobs.cc/platforms/arctic-wolf?src=github-secops-shifts) | 4 | - | - | - | - | - | 1 |
 | [Aspenview Technology Partners](https://cyberjobs.cc/cybersecurity-jobs/at/aspenview-technology-partners?src=github-secops-shifts) | - | - | - | 1 | - | 1 | 3 |
@@ -22,6 +22,7 @@ All **257** employers with open primary security operations roles stating explic
 | [CACI](https://cyberjobs.cc/cybersecurity-jobs/at/caci?src=github-secops-shifts) | - | - | - | - | - | - | 3 |
 | [Colt Technology Services](https://cyberjobs.cc/platforms/hackajob?src=github-secops-shifts) | - | - | - | - | - | - | - |
 | [CyberOne](https://cyberjobs.cc/platforms/cyberone?src=github-secops-shifts) | - | - | - | - | - | 2 | - |
+| [Flatiron Health](https://cyberjobs.cc/cybersecurity-jobs/at/flatiron-health?src=github-secops-shifts) | - | - | - | - | - | - | 3 |
 | [Gruve](https://cyberjobs.cc/platforms/gruve?src=github-secops-shifts) | - | - | - | - | - | 2 | 1 |
 | [GuidePoint Security](https://cyberjobs.cc/platforms/guidepoint-security?src=github-secops-shifts) | - | - | - | - | - | - | 3 |
 | [Motorola Solutions](https://cyberjobs.cc/cybersecurity-jobs/at/motorola-solutions?src=github-secops-shifts) | - | - | - | 2 | - | - | - |
@@ -59,7 +60,6 @@ All **257** employers with open primary security operations roles stating explic
 | [Surefire Cyber](https://cyberjobs.cc/cybersecurity-jobs/at/surefire-cyber?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
 | [Target](https://cyberjobs.cc/cybersecurity-jobs/at/target?src=github-secops-shifts) | - | - | - | - | 1 | - | 1 |
 | [TENEX.AI](https://cyberjobs.cc/platforms/tenex-ai?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
-| [The Aerospace Corporation](https://cyberjobs.cc/cybersecurity-jobs/at/the-aerospace-corporation?src=github-secops-shifts) | 1 | 1 | - | - | - | - | - |
 | [Thomson Reuters](https://cyberjobs.cc/cybersecurity-jobs/at/thomson-reuters?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
 | [True Anomaly](https://cyberjobs.cc/cybersecurity-jobs/at/true-anomaly?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
 | [UltraViolet Cyber](https://cyberjobs.cc/platforms/ultraviolet-cyber?src=github-secops-shifts) | - | - | - | - | - | 2 | - |
@@ -110,6 +110,7 @@ All **257** employers with open primary security operations roles stating explic
 | [Citizens Bank](https://cyberjobs.cc/cybersecurity-jobs/at/citizens-bank?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [ClearScore Technology](https://cyberjobs.cc/cybersecurity-jobs/at/clearscore-technology?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Coinbase](https://cyberjobs.cc/platforms/coinbase?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
+| [Concentric](https://cyberjobs.cc/cybersecurity-jobs/at/concentric?src=github-secops-shifts) | - | - | - | - | 1 | - | - |
 | [Cox Enterprises](https://cyberjobs.cc/cybersecurity-jobs/at/cox-enterprises?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Creative Artists Agency](https://cyberjobs.cc/cybersecurity-jobs/at/creative-artists-agency?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [CSX](https://cyberjobs.cc/cybersecurity-jobs/at/csx?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -174,6 +175,7 @@ All **257** employers with open primary security operations roles stating explic
 | [Lambda](https://cyberjobs.cc/cybersecurity-jobs/at/lambda?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [League](https://cyberjobs.cc/cybersecurity-jobs/at/league?src=github-secops-shifts) | 1 | - | - | - | - | - | - |
 | [Ledger](https://cyberjobs.cc/cybersecurity-jobs/at/ledger?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
+| [Legato Security](https://cyberjobs.cc/cybersecurity-jobs/at/legato-security?src=github-secops-shifts) | - | - | - | - | - | 1 | - |
 | [Legora](https://cyberjobs.cc/platforms/legora?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [LexisNexis](https://cyberjobs.cc/platforms/hackajob?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Long View Systems](https://cyberjobs.cc/platforms/long-view-systems?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -186,7 +188,6 @@ All **257** employers with open primary security operations roles stating explic
 | [Morgan Stanley](https://cyberjobs.cc/cybersecurity-jobs/at/morgan-stanley?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Moss](https://cyberjobs.cc/cybersecurity-jobs/at/moss?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Motion Recruitment](https://cyberjobs.cc/platforms/motion-recruitment?src=github-secops-shifts) | - | - | - | - | - | 1 | - |
-| [Navy Federal Credit Union](https://cyberjobs.cc/cybersecurity-jobs/at/navy-federal-credit-union?src=github-secops-shifts) | 1 | - | - | - | - | - | - |
 | [Netrix Global](https://cyberjobs.cc/platforms/netrix-global?src=github-secops-shifts) | 1 | - | - | - | - | - | - |
 | [Nexi Group](https://cyberjobs.cc/cybersecurity-jobs/at/nexi-group?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Nintex](https://cyberjobs.cc/cybersecurity-jobs/at/nintex?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -214,7 +215,6 @@ All **257** employers with open primary security operations roles stating explic
 | [Qualtrics](https://cyberjobs.cc/platforms/qualtrics?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Redwood Credit Union](https://cyberjobs.cc/cybersecurity-jobs/at/redwood-credit-union?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Regions Bank](https://cyberjobs.cc/cybersecurity-jobs/at/regions-bank?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
-| [REPAY](https://cyberjobs.cc/cybersecurity-jobs/at/repay?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Replit](https://cyberjobs.cc/cybersecurity-jobs/at/replit?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [RFA](https://cyberjobs.cc/platforms/rfa?src=github-secops-shifts) | 1 | - | - | - | - | - | - |
 | [Ripple](https://cyberjobs.cc/platforms/ripple?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -227,6 +227,7 @@ All **257** employers with open primary security operations roles stating explic
 | [SentinelOne](https://cyberjobs.cc/platforms/sentinelone?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Sezzle](https://cyberjobs.cc/platforms/sezzle?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [SMX](https://cyberjobs.cc/cybersecurity-jobs/at/smx?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
+| [SoFi](https://cyberjobs.cc/cybersecurity-jobs/at/sofi?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Soft2Bet](https://cyberjobs.cc/cybersecurity-jobs/at/soft2bet?src=github-secops-shifts) | - | 1 | - | - | - | - | - |
 | [SOFTSWISS](https://cyberjobs.cc/platforms/softswiss?src=github-secops-shifts) | - | - | - | - | - | 1 | - |
 | [Sonos](https://cyberjobs.cc/cybersecurity-jobs/at/sonos?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -244,6 +245,7 @@ All **257** employers with open primary security operations roles stating explic
 | [Tandem Health](https://cyberjobs.cc/cybersecurity-jobs/at/tandem-health?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Tanium](https://cyberjobs.cc/platforms/tanium?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [TD Bank](https://cyberjobs.cc/cybersecurity-jobs/at/td-bank?src=github-secops-shifts) | - | 1 | - | - | - | - | - |
+| [The Aerospace Corporation](https://cyberjobs.cc/cybersecurity-jobs/at/the-aerospace-corporation?src=github-secops-shifts) | 1 | - | - | - | - | - | - |
 | [Thinking Machines Lab](https://cyberjobs.cc/platforms/thinking-machines-lab?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Tlingit Haida Tribal Business](https://cyberjobs.cc/cybersecurity-jobs/at/tlingit-haida-tribal-business?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Tolmo](https://cyberjobs.cc/cybersecurity-jobs/at/tolmo?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -252,7 +254,5 @@ All **257** employers with open primary security operations roles stating explic
 | [Twilio](https://cyberjobs.cc/platforms/twilio?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Unison Group](https://cyberjobs.cc/cybersecurity-jobs/at/unison-group?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [University of Chicago](https://cyberjobs.cc/cybersecurity-jobs/at/university-of-chicago?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
-| [Vantor](https://cyberjobs.cc/cybersecurity-jobs/at/vantor?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
-| [Vercel](https://cyberjobs.cc/platforms/vercel?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 
 Missing a job, or found one that has closed? [Tell us](https://cyberjobs.cc/contact?src=github-secops-shifts).
