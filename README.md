@@ -2,7 +2,7 @@
 
 Live tracker of primary security operations, SOC analyst, incident response, and detection engineering openings grouped by **employer-stated working hours**, updated twice daily, last on **December 31, 2026**. A role that closes leaves the list automatically.
 
-Out of **1,391** open primary security operations roles today, **345** explicitly state working hours or on-call expectations across **259** employers, while **990** omit working hours (kept separate instead of guessed as 9 to 5).
+Out of **1,398** open primary security operations roles today, **347** explicitly state working hours or on-call expectations across **261** employers, while **994** omit working hours (kept separate instead of guessed as 9 to 5).
 
 Filter live by shift, country, remote eligibility, clearance, and employer on [CyberJobs.cc Security Operations Shift Finder](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts).
 
@@ -15,8 +15,8 @@ Filter live by shift, country, remote eligibility, clearance, and employer on [C
 | [Evening / 2nd shift](evening-and-night-shifts.md#evening--2nd-shift) | 6 | [Browse](https://cyberjobs.cc/security-operations-jobs/evening-shift?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=evening-shift) |
 | [Night / 3rd shift](evening-and-night-shifts.md#night--3rd-shift) | 10 | [Browse](https://cyberjobs.cc/security-operations-jobs/night-shift?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=night-shift) |
 | [Weekend shift](weekend-and-rotating-shifts.md#weekend-shift) | 26 | [Browse](https://cyberjobs.cc/security-operations-jobs/weekend-shift?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekend-shift) |
-| [Rotating / 24x7 shifts](weekend-and-rotating-shifts.md#rotating--247-shifts) | 29 | [Browse](https://cyberjobs.cc/security-operations-jobs/rotating-shifts?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=rotating-shifts) |
-| [Employers hiring by shift (full matrix)](employers-by-shift.md) | 259 employers | [Matrix](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts#employers-by-shift) | [All shifts OPML](https://cyberjobs.cc/feeds/opml.xml?source=github-secops-shifts) |
+| [Rotating / 24x7 shifts](weekend-and-rotating-shifts.md#rotating--247-shifts) | 31 | [Browse](https://cyberjobs.cc/security-operations-jobs/rotating-shifts?src=github-secops-shifts) | [RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=rotating-shifts) |
+| [Employers hiring by shift (full matrix)](employers-by-shift.md) | 261 employers | [Matrix](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts#employers-by-shift) | [All shifts OPML](https://cyberjobs.cc/feeds/opml.xml?source=github-secops-shifts) |
 
 ## Top employers stating shifts right now
 
@@ -43,7 +43,7 @@ Filter live by shift, country, remote eligibility, clearance, and employer on [C
 | [Flatiron Health](https://cyberjobs.cc/cybersecurity-jobs/at/flatiron-health?src=github-secops-shifts) | - | - | - | - | - | - | 3 |
 | [Gruve](https://cyberjobs.cc/platforms/gruve?src=github-secops-shifts) | - | - | - | - | - | 2 | 1 |
 
-See all 259 employers in [employers-by-shift.md](employers-by-shift.md).
+See all 261 employers in [employers-by-shift.md](employers-by-shift.md).
 
 ## Newest fixed-shift primary openings
 

@@ -1,6 +1,6 @@
 # Employers Hiring Security Operations Staff by Shift
 
-All **259** employers with open primary security operations roles stating explicit working hours or on-call expectations. Updated December 31, 2026. [Back to README](README.md) · [Interactive shift finder on CyberJobs.cc](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts).
+All **261** employers with open primary security operations roles stating explicit working hours or on-call expectations. Updated December 31, 2026. [Back to README](README.md) · [Interactive shift finder on CyberJobs.cc](https://cyberjobs.cc/security-operations-jobs?src=github-secops-shifts).
 
 | Employer | Day (no on-call) | Day + on-call | 2nd / Evening | 3rd / Night | Weekend | 24/7 Rotating | On-call |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -53,6 +53,7 @@ All **259** employers with open primary security operations roles stating explic
 | [NBCUniversal](https://cyberjobs.cc/platforms/nbcuniversal?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
 | [Nebius](https://cyberjobs.cc/platforms/nebius?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
 | [Nomura](https://cyberjobs.cc/cybersecurity-jobs/at/nomura?src=github-secops-shifts) | - | - | - | - | - | 2 | - |
+| [ON2IT](https://cyberjobs.cc/cybersecurity-jobs/at/on2it?src=github-secops-shifts) | - | - | - | - | - | 2 | - |
 | [OnePay](https://cyberjobs.cc/platforms/onepay?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
 | [Raymond James](https://cyberjobs.cc/cybersecurity-jobs/at/raymond-james?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
 | [Robinhood](https://cyberjobs.cc/platforms/robinhood?src=github-secops-shifts) | - | - | - | - | - | - | 2 |
@@ -120,6 +121,7 @@ All **259** employers with open primary security operations roles stating explic
 | [dcbel](https://cyberjobs.cc/cybersecurity-jobs/at/dcbel?src=github-secops-shifts) | - | - | - | - | - | - | - |
 | [DeepHealth](https://cyberjobs.cc/platforms/deephealth?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Deepwatch](https://cyberjobs.cc/cybersecurity-jobs/at/deepwatch?src=github-secops-shifts) | - | - | 1 | - | - | - | - |
+| [Delinea](https://cyberjobs.cc/platforms/delinea?src=github-secops-shifts) | - | - | 1 | - | - | - | - |
 | [Deliveroo](https://cyberjobs.cc/platforms/deliveroo?src=github-secops-shifts) | - | - | - | - | 1 | - | - |
 | [Dentons](https://cyberjobs.cc/cybersecurity-jobs/at/dentons?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [DEPT®](https://cyberjobs.cc/cybersecurity-jobs/at/dept?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -252,7 +254,5 @@ All **259** employers with open primary security operations roles stating explic
 | [Transamerica](https://cyberjobs.cc/cybersecurity-jobs/at/transamerica?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Triumph](https://cyberjobs.cc/cybersecurity-jobs/at/triumph?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Twilio](https://cyberjobs.cc/platforms/twilio?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
-| [Unison Group](https://cyberjobs.cc/cybersecurity-jobs/at/unison-group?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
-| [University of Chicago](https://cyberjobs.cc/cybersecurity-jobs/at/university-of-chicago?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 
 Missing a job, or found one that has closed? [Tell us](https://cyberjobs.cc/contact?src=github-secops-shifts).

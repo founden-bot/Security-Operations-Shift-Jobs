@@ -84,12 +84,14 @@ Primary security operations roles stating dedicated weekend shifts (e.g. Friday 
 | [Associate OT Security Analyst (UK)](https://cyberjobs.cc/jobs/associate-ot-security-analyst-uk-e3a9362e8045?src=github-secops-shifts) | Dragos | Remote (United Kingdom) |  | Rotating / 24x7 shifts - "Schedules start Monday-Friday, 8am-5pm (MT for US, CEST for Europe, AEST for ANZ), then move… |  | Dec 18 |
 | [Cyber Defence Analyst](https://cyberjobs.cc/jobs/cyber-defence-analyst-b374a985b3af?src=github-secops-shifts) | Leidos via hackajob | Farnborough, United Kingdom |  | Rotating / 24x7 shifts - "Demonstrates the reliability and flexibility needed to support the agreed shift rota and main… | Clearance, eligible to obtain | Nov 6 |
 
-### Europe (3)
+### Europe (5)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [SOC Analyst L1](https://cyberjobs.cc/jobs/soc-analyst-l1-561e1efe82d3?src=github-secops-shifts) | ELCA Informatique | Zurich, Switzerland |  | Rotating / 24x7 shifts - "Wichtig: Die Position ist in Zürich angesiedelt und beinhaltet die Arbeit in einem rotierende… |  | Dec 23 |
 | [Incident and Security Operations Engineer](https://cyberjobs.cc/jobs/incident-and-security-operations-engineer-1b44191e00c3?src=github-secops-shifts) | Xsolla | Berlin, Germany |  | Rotating / 24x7 shifts - "Comfort with 24x7 shift-based operations as part of a follow-the-sun model with handoff overl… |  | Dec 21 |
 | [Cybersecurity Enthusiast Wanted! (m/f/n)](https://cyberjobs.cc/jobs/cybersecurity-enthusiast-wanted-m-f-n-a90edead4327?src=github-secops-shifts) | ESET | Košice; Bratislava; Žilina |  | Rotating / 24x7 shifts - "Willingness to embrace 24/7 shift work for monitoring client environments." |  | Oct 27 |
+| [SOC Cyber Security Specialist](https://cyberjobs.cc/jobs/soc-cyber-security-specialist-145558ad3b17?src=github-secops-shifts) | ON2IT | Zaltbommel, Gelderland, Netherlands |  | Rotating / 24x7 shifts - "Willing to join a 24x7 shift rotation" |  | Sep 10 |
+| [Traineeship Cybersecurity](https://cyberjobs.cc/jobs/traineeship-cybersecurity-62430313f9c1?src=github-secops-shifts) | ON2IT | Zaltbommel, Gelderland, Netherlands |  | Rotating / 24x7 shifts - "This means you’ll work in rotating shifts:" |  | Sep 10 |
 
 Missing a job, or found one that has closed? [Tell us](https://cyberjobs.cc/contact?src=github-secops-shifts).
