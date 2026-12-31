@@ -1,0 +1,48 @@
+# Twice-daily sync from https://cyberjobs.cc/feeds/github/secops-shifts/
+name: Update security operations shift jobs
+
+on:
+  schedule:
+    - cron: "37 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Read the pages
+        run: |
+          set -euo pipefail
+          get() {
+            curl -fsS --retry 5 --retry-delay 30 --retry-all-errors --max-time 90 \
+              -A "cyberjobs-github-list/1.0 (+https://github.com/${GITHUB_REPOSITORY})" \
+              "https://cyberjobs.cc/feeds/github/secops-shifts/$1" -o "$2"
+          }
+          mkdir -p "$RUNNER_TEMP/new"
+          get files.txt "$RUNNER_TEMP/files.txt"
+          grep -qx 'README.md' "$RUNNER_TEMP/files.txt"
+          while read -r file; do
+            [[ "$file" =~ ^[A-Za-z-]+\.md$ ]]
+            get "$file" "$RUNNER_TEMP/new/$file"
+            head -1 "$RUNNER_TEMP/new/$file" | grep -q '^# '
+          done < "$RUNNER_TEMP/files.txt"
+          rm -f ./*.md
+          cp "$RUNNER_TEMP"/new/*.md .
+      - name: Commit what changed
+        run: |
+          set -euo pipefail
+          git add -A
+          git diff --cached --quiet && { echo "Nothing changed."; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Security operations shifts open on $(date -u '+%B %-d, %Y')"
+          git push
