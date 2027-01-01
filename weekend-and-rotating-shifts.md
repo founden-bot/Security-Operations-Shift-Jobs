@@ -1,14 +1,13 @@
 # Weekend & 24/7 Rotating Shift Security Operations Jobs
 
-Primary security operations roles stating dedicated weekend shifts (e.g. Friday to Monday, Wednesday to Saturday) or 24/7 rotating shifts. Updated December 31, 2026. [Back to README](README.md) · [Weekend RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekend-shift) · [Rotating RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=rotating-shifts).
+Primary security operations roles stating dedicated weekend shifts (e.g. Friday to Monday, Wednesday to Saturday) or 24/7 rotating shifts. Updated January 1, 2027. [Back to README](README.md) · [Weekend RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekend-shift) · [Rotating RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=rotating-shifts).
 
 ## Weekend shift
 
-### United States (23)
+### United States (22)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [SOC Analyst (Nights)](https://cyberjobs.cc/jobs/soc-analyst-nights-79be9d962287?src=github-secops-shifts) | Concentric | Seattle, Washington | $35/hr | Fixed weekend shift - "\*This is a full-time position, working the night shift Wednesday through Saturday from 0800 - 06… | No visa sponsorship | Dec 30 |
 | [Senior Cybersecurity Defense Operations Analyst](https://cyberjobs.cc/jobs/senior-cybersecurity-defense-operations-analyst-c2512d1dbe28?src=github-secops-shifts) | Humana | Remote Kentucky; Remote North Carolina; Remote… | $97,900–$133,500/yr | Fixed weekend shift - "The role requires a Wednesday to Saturday schedule (four 10-hour shifts per week) to support cyb… |  | Dec 24 |
 | [(Cyber) Incident Management Analyst - Weekend Day Shift](https://cyberjobs.cc/jobs/cyber-incident-management-analyst-weekend-day-shift-76061cbdc457?src=github-secops-shifts) | Nightwing via hackajob | Arlington, United States | $99,000–$206,000/yr | Fixed weekend shift - "Title states: (Cyber) Incident Management Analyst - Weekend Day Shift" - Registration via hackaj… | TS/SCI, held already | Dec 21 |
 | [(Cyber) Incident Management Analyst - Weekend Day Shift](https://cyberjobs.cc/jobs/cyber-incident-management-analyst-weekend-day-shift-90a72b5e9e77?src=github-secops-shifts) | Nightwing via hackajob | Arlington, United States | $77,000–$163,000/yr | Fixed weekend shift - "Title states: (Cyber) Incident Management Analyst - Weekend Day Shift" - Registration via hackaj… | TS/SCI, held already | Dec 21 |
@@ -48,10 +47,11 @@ Primary security operations roles stating dedicated weekend shifts (e.g. Friday 
 
 ## Rotating / 24/7 shifts
 
-### United States (23)
+### United States (24)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [2027 Information Security Operations Center Analyst Technical I…](https://cyberjobs.cc/jobs/2027-information-security-operations-center-analyst-technical-intern-may-and-80a4548338b4?src=github-secops-shifts) | The Church of Jesus Christ of Latte… | Riverton, UT, United States |  | Rotating / 24x7 shifts - "A position on this team requires shift work and is a highly interactive team environment." |  | Jan 1 |
 | [Cybersecurity Analyst](https://cyberjobs.cc/jobs/cybersecurity-analyst-fe5b165a4ff4?src=github-secops-shifts) | GDIT | Oklahoma City, OK, US | $58,968–$71,300/yr | Rotating / 24x7 shifts - "Entry level security analyst supporting 24x7 security operations center (SOC) monitoring and… | Public Trust, held already | Dec 28 |
 | [Senior Security Operations Center ( SOC ) Analyst - Level 2](https://cyberjobs.cc/jobs/senior-security-operations-center-soc-analyst-level-2-5dd813ac668b?src=github-secops-shifts) | CVS Health | Remote (Work At Home-Texas; Work At Home-Idaho;… | $64,890–$173,040/yr | Rotating / 24x7 shifts - "Work the designated shift assigned to this position." |  | Dec 27 |
 | [Information Security Analyst III - Cybersecurity Incident Respo…](https://cyberjobs.cc/jobs/information-security-analyst-iii-cybersecurity-incident-response-team-csirt-c4af484ffc4e?src=github-secops-shifts) | Frost Bank | San Antonio, TX, United States |  | Rotating / 24x7 shifts - "Investigate and respond to significant cyber security alerts on a rotational 24/7 coverage sc… |  | Dec 27 |

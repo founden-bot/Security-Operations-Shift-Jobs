@@ -1,6 +1,6 @@
 # Evening (2nd Shift) & Night (3rd Shift) Security Operations Jobs
 
-Primary security operations roles whose postings explicitly state fixed evening/2nd shift or overnight/3rd shift hours. Updated December 31, 2026. [Back to README](README.md) · [Evening RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=evening-shift) · [Night RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=night-shift).
+Primary security operations roles whose postings explicitly state fixed evening/2nd shift or overnight/3rd shift hours. Updated January 1, 2027. [Back to README](README.md) · [Evening RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=evening-shift) · [Night RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=night-shift).
 
 ## Evening / 2nd shift
 
@@ -22,10 +22,11 @@ Primary security operations roles whose postings explicitly state fixed evening/
 
 ## Night / 3rd shift
 
-### United States (10)
+### United States (11)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [SOC Analyst (Night Shift)](https://cyberjobs.cc/jobs/soc-analyst-night-shift-79be9d962287?src=github-secops-shifts) | Concentric | Seattle, Washington | $35/hr | Fixed night / 3rd shift - "\*This is a full-time position, working the night shift Wednesday through Saturday from 1800… | No visa sponsorship | Dec 30 |
 | [(Cyber) Incident Management Analyst - 3rd Shift](https://cyberjobs.cc/jobs/cyber-incident-management-analyst-3rd-shift-73ce5eb90416?src=github-secops-shifts) | Nightwing via hackajob | Arlington, United States | $99,000–$206,000/yr | Fixed night / 3rd shift - "Title states: (Cyber) Incident Management Analyst - 3rd Shift" - Registration via hackajob | TS/SCI, held already | Dec 21 |
 | [(Cyber) Incident Management Analyst - 3rd Shift](https://cyberjobs.cc/jobs/cyber-incident-management-analyst-3rd-shift-0ff285285e2e?src=github-secops-shifts) | Nightwing via hackajob | Arlington, United States | $77,000–$163,000/yr | Fixed night / 3rd shift - "Title states: (Cyber) Incident Management Analyst - 3rd Shift" - Registration via hackajob | TS/SCI, held already | Dec 21 |
 | [Security Operations Center (SOC) Analyst II](https://cyberjobs.cc/jobs/security-operations-center-soc-analyst-ii-594fd2ea6cbd?src=github-secops-shifts) | Leidos | Shiloh, IL | $89,700–$162,150/yr | Fixed night / 3rd shift - "Mid Shift: 10:00 PM - 8:00 AM" | TS/SCI, held already | Dec 10 |
