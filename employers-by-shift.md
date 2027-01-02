@@ -79,7 +79,6 @@ All **263** employers with open primary security operations roles stating explic
 | [Allstate](https://cyberjobs.cc/cybersecurity-jobs/at/allstate?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Alpaca](https://cyberjobs.cc/platforms/alpaca?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Amentum](https://cyberjobs.cc/cybersecurity-jobs/at/amentum?src=github-secops-shifts) | 1 | - | - | - | - | - | - |
-| [American Electric Power](https://cyberjobs.cc/cybersecurity-jobs/at/american-electric-power?src=github-secops-shifts) | - | - | - | - | - | 1 | - |
 | [AmSty](https://cyberjobs.cc/cybersecurity-jobs/at/amsty?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Anaplan](https://cyberjobs.cc/platforms/anaplan?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Apollo Information Systems](https://cyberjobs.cc/platforms/apollo-information-systems?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -87,6 +86,7 @@ All **263** employers with open primary security operations roles stating explic
 | [Asymmetric Research](https://cyberjobs.cc/platforms/asymmetric-re?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [AT&T](https://cyberjobs.cc/cybersecurity-jobs/at/at-t?src=github-secops-shifts) | 1 | - | - | - | - | - | - |
 | [Baldwin EMC](https://cyberjobs.cc/cybersecurity-jobs/at/baldwin-emc?src=github-secops-shifts) | 1 | - | - | - | - | - | - |
+| [Baobab Insurance](https://cyberjobs.cc/cybersecurity-jobs/at/baobab-insurance?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Baseten](https://cyberjobs.cc/cybersecurity-jobs/at/baseten?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [BDO USA](https://cyberjobs.cc/cybersecurity-jobs/at/bdo-usa?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [BetterUp](https://cyberjobs.cc/cybersecurity-jobs/at/betterup?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
@@ -143,6 +143,7 @@ All **263** employers with open primary security operations roles stating explic
 | [fal](https://cyberjobs.cc/platforms/fal?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Financeit](https://cyberjobs.cc/cybersecurity-jobs/at/financeit?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Fiserv](https://cyberjobs.cc/cybersecurity-jobs/at/fiserv?src=github-secops-shifts) | - | 1 | - | - | - | - | - |
+| [Forbright Bank](https://cyberjobs.cc/cybersecurity-jobs/at/forbright-bank?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Frost Bank](https://cyberjobs.cc/cybersecurity-jobs/at/frost-bank?src=github-secops-shifts) | - | - | - | - | - | 1 | - |
 | [Fullscript](https://cyberjobs.cc/platforms/fullscript?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [FYUL](https://cyberjobs.cc/platforms/fyul?src=github-secops-shifts) | - | - | - | - | - | - | - |
@@ -209,7 +210,6 @@ All **263** employers with open primary security operations roles stating explic
 | [Penumbra](https://cyberjobs.cc/cybersecurity-jobs/at/penumbra?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Peraton](https://cyberjobs.cc/cybersecurity-jobs/at/peraton?src=github-secops-shifts) | - | - | - | - | - | 1 | - |
 | [Perplexity](https://cyberjobs.cc/platforms/perplexity?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
-| [Pfizer](https://cyberjobs.cc/cybersecurity-jobs/at/pfizer?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Pinterest](https://cyberjobs.cc/platforms/pinterest?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Planned Parenthood Federation of America](https://cyberjobs.cc/cybersecurity-jobs/at/planned-parenthood-federation-of-america?src=github-secops-shifts) | - | - | - | - | - | - | 1 |
 | [Polk County, Florida](https://cyberjobs.cc/cybersecurity-jobs/at/polk-county-florida?src=github-secops-shifts) | - | - | - | - | - | - | 1 |

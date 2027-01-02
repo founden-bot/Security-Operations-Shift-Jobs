@@ -47,7 +47,7 @@ Primary security operations roles stating dedicated weekend shifts (e.g. Friday 
 
 ## Rotating / 24/7 shifts
 
-### United States (24)
+### United States (23)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -57,7 +57,6 @@ Primary security operations roles stating dedicated weekend shifts (e.g. Friday 
 | [Information Security Analyst III - Cybersecurity Incident Respo…](https://cyberjobs.cc/jobs/information-security-analyst-iii-cybersecurity-incident-response-team-csirt-c4af484ffc4e?src=github-secops-shifts) | Frost Bank | San Antonio, TX, United States |  | Rotating / 24x7 shifts - "Investigate and respond to significant cyber security alerts on a rotational 24/7 coverage sc… |  | Dec 27 |
 | [Security Operations Center (SOC) Analyst, L1](https://cyberjobs.cc/jobs/security-operations-center-soc-analyst-l1-7d671788b2cf?src=github-secops-shifts) | Legato Security | Salt Lake City, Utah, United States |  | Rotating / 24x7 shifts - "Ability to work rotating shifts, including nights, weekends, and holidays as required." |  | Dec 24 |
 | [Senior Information Security Associate - Incident Response & Thr…](https://cyberjobs.cc/jobs/senior-information-security-associate-incident-response-threat-hunting-8e55fb05faec?src=github-secops-shifts) | Nomura | Jacksonville, FL, United States | $95,000–$120,000/yr | Rotating / 24x7 shifts - "Must be able to work rotating shifts as part of 24/7 coverage" |  | Dec 24 |
-| [Security Specialist(CIRC/SOC)](https://cyberjobs.cc/jobs/security-specialist-circ-soc-d9a02017f171?src=github-secops-shifts) | American Electric Power | Columbus, OH | $74,551.00–$93,188.50/yr | Rotating / 24x7 shifts - "Maintain flexibility in a fast-paced, shift-based SOC/CIRC environment." | Secret, eligible to obtain | Dec 23 |
 | [Federal SecOps Analyst](https://cyberjobs.cc/jobs/federal-secops-analyst-ffa910dbbe97?src=github-secops-shifts) | Hitachi | Reston, VA, United States | $90,000–$120,000/yr | Rotating / 24x7 shifts - "24x7x365 rotating shifts, including nights, weekends, and holidays" | Secret, held already | Dec 23 |
 | [Senior Enterprise Incident Response Advisor](https://cyberjobs.cc/jobs/senior-enterprise-incident-response-advisor-9ada8ac25144?src=github-secops-shifts) | Vanguard via hackajob | Malvern, United States |  | Rotating / 24x7 shifts - "Participate in a rotating 24/7 on-call schedule, including evenings, weekends, and holidays a… | No visa sponsorship | Dec 23 |
 | [SOC Security Analyst 2](https://cyberjobs.cc/jobs/soc-security-analyst-2-4acb21333637?src=github-secops-shifts) | University of Miami | Miami, FL |  | Rotating / 24x7 shifts - "On Site- Miami: South Florida Based Candidates/ Irregular Rotating Shifts:\*\* 24/7/365 \*\*Secur… |  | Dec 22 |
