@@ -1,6 +1,6 @@
 # Evening (2nd Shift) & Night (3rd Shift) Security Operations Jobs
 
-Primary security operations roles whose postings explicitly state fixed evening/2nd shift or overnight/3rd shift hours. Updated January 1, 2027. [Back to README](README.md) · [Evening RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=evening-shift) · [Night RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=night-shift).
+Primary security operations roles whose postings explicitly state fixed evening/2nd shift or overnight/3rd shift hours. Updated January 2, 2027. [Back to README](README.md) · [Evening RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=evening-shift) · [Night RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=night-shift).
 
 ## Evening / 2nd shift
 

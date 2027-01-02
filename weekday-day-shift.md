@@ -1,18 +1,16 @@
 # Weekday & Day Shift Security Operations Jobs
 
-Primary security operations roles whose postings explicitly state Monday to Friday, 1st shift, or daytime business hours. Updated January 1, 2027. [Back to README](README.md) · [RSS (no on-call stated)](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekday-no-oncall).
+Primary security operations roles whose postings explicitly state Monday to Friday, 1st shift, or daytime business hours. Updated January 2, 2027. [Back to README](README.md) · [RSS (no on-call stated)](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekday-no-oncall).
 
 ## Weekday / day shift (no on-call stated)
 
-### United States (41)
+### United States (39)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Information Security Analyst Principal](https://cyberjobs.cc/jobs/information-security-analyst-principal-24fb0113c970?src=github-secops-shifts) | GDIT | Remote (Any Location / Remote, United States) | $110,500–$149,500/yr | Weekday / day shift - "Full-flex work week to own your priorities at work and at home, with core work hours Monday – Fr… | Public Trust, held already | Dec 31 |
 | [Information Security Launch Intern (Summer 2027)](https://cyberjobs.cc/jobs/information-security-launch-intern-summer-2027-0322c10278b0?src=github-secops-shifts) | CrowdStrike | USA - Sunnyvale, CA | $28–$35/hr | Weekday / day shift - "Time Commitment: Interns are expected to work 40 hours per week, Monday through Friday, during s… |  | Dec 29 |
 | [Network Security Specialist - Level III](https://cyberjobs.cc/jobs/network-security-specialist-level-iii-3e1759adc7b8?src=github-secops-shifts) | Resource Management Concepts | Crane, Indiana, United States | $75,000–$85,000/yr | Weekday / day shift - "We offer Monday to Friday full-time day shift work, and can assist in paid relocation." | Secret, held already | Dec 29 |
-| [Cloud Cybersecurity Incident Response Analyst, Mid](https://cyberjobs.cc/jobs/cloud-cybersecurity-incident-response-analyst-mid-ff1131d710fc?src=github-secops-shifts) | Booz Allen Hamilton | McLean, VA | $62,000–$141,000/yr | Weekday / day shift - "Ability to work after standard business hours, including some evenings and some weekends, take a… |  | Dec 21 |
-| [Cloud Cybersecurity Incident Response Analyst, Senior](https://cyberjobs.cc/jobs/cloud-cybersecurity-incident-response-analyst-senior-6096b67d9cd4?src=github-secops-shifts) | Booz Allen Hamilton | McLean, VA | $86,800–$198,000/yr | Weekday / day shift - "Ability to work after standard business hours, including some evenings and some weekends, take a… |  | Dec 21 |
 | [(Cyber) Incident Management Analyst - 1st Shift](https://cyberjobs.cc/jobs/cyber-incident-management-analyst-1st-shift-e77f95affb82?src=github-secops-shifts) | Nightwing via hackajob | Arlington, United States | $99,000–$206,000/yr | Weekday / day shift - "Title states: (Cyber) Incident Management Analyst - 1st Shift" - Registration via hackajob | TS/SCI, held already | Dec 21 |
 | [(Cyber) Incident Management Analyst - 1st Shift](https://cyberjobs.cc/jobs/cyber-incident-management-analyst-1st-shift-b07dcae1c809?src=github-secops-shifts) | Nightwing via hackajob | Arlington, United States | $77,000–$163,000/yr | Weekday / day shift - "Title states: (Cyber) Incident Management Analyst - 1st Shift" - Registration via hackajob | TS/SCI, held already | Dec 21 |
 | [Detection Engineer Analyst](https://cyberjobs.cc/jobs/detection-engineer-analyst-4052b24f8eb1?src=github-secops-shifts) | Resource Management Concepts | Quantico, Virginia, United States | $120,000–$140,000/yr | Weekday / day shift - "Schedule: M-F, 5 X 8, between 7:00am EST and 5:00pm EST, normally not to exceed 40 hours per wee… | TS/SCI, held already | Dec 21 |
@@ -119,35 +117,39 @@ Primary security operations roles whose postings explicitly state Monday to Frid
 
 ## Flexible / agreed hours (primary roles)
 
-### United States (3)
+### United States (4)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Cybersecurity Engineer (Blue Team)](https://cyberjobs.cc/jobs/cybersecurity-engineer-blue-team-654bd91434a7?src=github-secops-shifts) | Venus Aerospace | Houston, TX |  | Flexible / agreed hours - "We have a flex-Friday flexible schedule, unlimited PTO, and receive professional development… |  | Dec 3 |
 | [Senior Detection & Response Engineer (Security Operations)](https://cyberjobs.cc/jobs/senior-detection-response-engineer-security-operations-d2af6405bcc5?src=github-secops-shifts) | Qualified Health | Remote (Palo Alto, CA) | $190,000–$210,000/yr | Flexible hours + on-call - "Our employees are integral to achieving our goals so we are proud to offer competitive sala… |  | Nov 23 |
 | [Security Engineer, Field Innovation, Security Search and Observ…](https://cyberjobs.cc/jobs/security-engineer-field-innovation-security-search-and-observability-sso-a052346c2d3d?src=github-secops-shifts) | Amazon | Austin, TX +5 more | $166,600–$212,800/yr | Flexible / agreed hours - "Collaborate across science, engineering, partner, and field teams, operating with flexible h… |  | Nov 4 |
 | [Security Engineer, Detection & Response](https://cyberjobs.cc/jobs/security-engineer-detection-response-41d6ddcaff29?src=github-secops-shifts) | Anthropic | San Francisco, CA \| New York City +3 more | $300,000–$405,000/yr | Flexible hours + on-call - "We offer competitive compensation and benefits, optional equity donation matching, generous… | Sponsors visas | Nov 10 |
 
-### Canada (1)
+### Canada (2)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Digital Forensics & Incident Response (DFIR) Intake &Triage Eng…](https://cyberjobs.cc/jobs/digital-forensics-incident-response-dfir-intake-triage-engineer-7fa9cd45a38c?src=github-secops-shifts) | Sophos | Remote (Canada) | CAD 98,000–164,000/yr | Flexible / agreed hours - "Work a flexible schedule, including nights, weekends, and holidays, as part of a global 24/7… |  | Nov 30 |
 | [Cybersecurity Ops Administrator](https://cyberjobs.cc/jobs/cybersecurity-ops-administrator-2380cdacce38?src=github-secops-shifts) | dcbel | Montréal, Quebec |  | Flexible / agreed hours - "Full benefits package including Health insurance, Health virtual care, employee stock option… |  | Nov 19 |
 
-### United Kingdom and Ireland (3)
+### United Kingdom and Ireland (4)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Digital Forensics & Incident Response (DFIR) Intake & Triage En…](https://cyberjobs.cc/jobs/digital-forensics-incident-response-dfir-intake-triage-engineer-6baa84371da2?src=github-secops-shifts) | Sophos | Remote (India) |  | Flexible / agreed hours - "Work a flexible schedule, including nights, weekends, and holidays, as part of a global 24/7… |  | Dec 16 |
 | [Cyber incident response lead](https://cyberjobs.cc/jobs/cyber-incident-response-lead-85c00c65a1b4?src=github-secops-shifts) | Colt Technology Services via hackaj… | London, United Kingdom |  | Flexible hours + on-call - "Flexible working hours and the option to work from home." - Registration via hackajob |  | Nov 26 |
 | [Senior security detection engineer](https://cyberjobs.cc/jobs/senior-security-detection-engineer-1619686e5b9d?src=github-secops-shifts) | Colt Technology Services via hackaj… | London, United Kingdom |  | Flexible / agreed hours - "Flexible working hours and the option to work from home." - Registration via hackajob |  | Nov 26 |
 | [Specialist, cyber threat hunter](https://cyberjobs.cc/jobs/specialist-cyber-threat-hunter-e9adbe5daea3?src=github-secops-shifts) | Colt Technology Services via hackaj… | London, United Kingdom |  | Flexible / agreed hours - "Flexible working hours and the option to work from home." - Registration via hackajob |  | Nov 26 |
 
-### Europe (11)
+### Europe (12)
 
 | Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Senior Detection & Response Engineer (SecOps) (100% Remote with…](https://cyberjobs.cc/jobs/senior-detection-response-engineer-secops-100-remote-within-spain-718a46134a3c?src=github-secops-shifts) | Docplanner | Remote (Barcelona) |  | Flexible / agreed hours - "Flexible working hours (fully flexible, as in most cases you only have to be on a couple of… |  | Dec 23 |
 | [Senior Subject Matter Expert (f/m/d) Detection Engineering & SO…](https://cyberjobs.cc/jobs/senior-subject-matter-expert-f-m-d-detection-engineering-soc-automation-3bc81125f6d5?src=github-secops-shifts) | IONOS | Revaler Straße 28-31, 10245 Berlin |  | Flexible hours + on-call - "Flexible working hours through trust-based working hours." |  | Dec 23 |
 | [Senior Subject Matter Expert (f/m/d) Incident Response & Forens…](https://cyberjobs.cc/jobs/senior-subject-matter-expert-f-m-d-incident-response-forensics-abf49135cbb5?src=github-secops-shifts) | IONOS | Revaler Straße 28-31, 10245 Berlin |  | Flexible hours + on-call - "Flexible working hours through trust-based working hours." |  | Dec 23 |
+| [Digital Forensics & Incident Response (DFIR) Intake & Triage En…](https://cyberjobs.cc/jobs/digital-forensics-incident-response-dfir-intake-triage-engineer-6baa84371da2?src=github-secops-shifts) | Sophos | Remote (India) |  | Flexible / agreed hours - "Work a flexible schedule, including nights, weekends, and holidays, as part of a global 24/7… |  | Dec 16 |
 | [Senior Security Engineer](https://cyberjobs.cc/jobs/senior-security-engineer-e45a9d3f2e9f?src=github-secops-shifts) | Beyond | Remote (Romania) |  | Flexible / agreed hours - "Flexible working hours." |  | Dec 15 |
 | [Cybersecurity Threat Detection & Response Engineer](https://cyberjobs.cc/jobs/cybersecurity-threat-detection-response-engineer-63c623e0a8df?src=github-secops-shifts) | HP | Sant Cugat del Valles, Barcelona, Spain |  | Flexible hours + on-call - "Flexible working hours to support work–life balance" |  | Dec 11 |
 | [Senior Defensive Security Consultant - SOC, Detection & Inciden…](https://cyberjobs.cc/jobs/senior-defensive-security-consultant-soc-detection-incident-response-industries-80f45e5bba09?src=github-secops-shifts) | EY | Diegem, Belgium |  | Flexible / agreed hours - "We offer flexible working hours and working from home multiple days per week is possible." |  | Dec 3 |
@@ -156,5 +158,11 @@ Primary security operations roles whose postings explicitly state Monday to Frid
 | [Senior Cybersecurity Engineer (Infrastructure)](https://cyberjobs.cc/jobs/senior-cybersecurity-engineer-infrastructure-8e932325436c?src=github-secops-shifts) | FYUL | Remote (Rīga, Latvia; Warsaw +4 more) |  | Flexible / agreed hours - "Flexible working hours (start your day as late as 11 AM)" |  | Oct 16 |
 | [Senior/Staff Security Engineer, Detection & Response](https://cyberjobs.cc/jobs/senior-staff-security-engineer-detection-response-0a5c27a82627?src=github-secops-shifts) | Anthropic | Zürich, CH |  | Flexible hours + on-call - "We offer competitive compensation and benefits, optional equity donation matching, generous… | Sponsors visas | Oct 9 |
 | [Senior Cyber Security Analyst - EMEA](https://cyberjobs.cc/jobs/senior-cyber-security-analyst-emea-03eb5b6909f0?src=github-secops-shifts) | Intuition Machines | Remote (Poland; Romania; Austria; Croatia; Czec… |  | Flexible / agreed hours - "Fully remote position with flexible working hours." |  | Nov 8 |
+
+### Jobs spanning all four regions (1)
+
+| Role | Employer | Where | Pay | Stated shift & wording | Clearance / visa | Posted |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Senior SecOps Engineer](https://cyberjobs.cc/jobs/senior-secops-engineer-bd148ce4b90c?src=github-secops-shifts) | Lido | Remote (Worldwide) |  | Flexible / agreed hours - "Flexible schedule." |  | Dec 1 |
 
 Missing a job, or found one that has closed? [Tell us](https://cyberjobs.cc/contact?src=github-secops-shifts).

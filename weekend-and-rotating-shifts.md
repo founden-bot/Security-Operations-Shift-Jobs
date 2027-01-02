@@ -1,6 +1,6 @@
 # Weekend & 24/7 Rotating Shift Security Operations Jobs
 
-Primary security operations roles stating dedicated weekend shifts (e.g. Friday to Monday, Wednesday to Saturday) or 24/7 rotating shifts. Updated January 1, 2027. [Back to README](README.md) · [Weekend RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekend-shift) · [Rotating RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=rotating-shifts).
+Primary security operations roles stating dedicated weekend shifts (e.g. Friday to Monday, Wednesday to Saturday) or 24/7 rotating shifts. Updated January 2, 2027. [Back to README](README.md) · [Weekend RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=weekend-shift) · [Rotating RSS](https://cyberjobs.cc/feeds/rss.xml?source=rss-github-secops-shifts&schedule=rotating-shifts).
 
 ## Weekend shift
 
